@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechInventory Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo TechInventory">
+    </div>
+
+    <div>
+        <h1>TechInventory Pro</h1>
+        <p>Gestión inteligente de productos tecnológicos</p>
+    </div>
+
+</header>
+
+    <main>
+
+        <section class="formulario">
+
+            <h2>Registrar Producto</h2>
+
+            <label for="codigo">Código del producto</label>
+            <input type="text" id="codigo" placeholder="Ej: P001">
+
+            <label for="nombre">Nombre del producto</label>
+            <input type="text" id="nombre" placeholder="Ej: Laptop Gamer">
+
+            <label for="categoria">Categoría</label>
+            <input type="text" id="categoria" placeholder="Ej: Computadoras">
+
+            <label for="precio">Precio</label>
+            <input type="number" id="precio" placeholder="Ej: 500000">
+
+            <label for="cantidad">Cantidad disponible</label>
+            <input type="number" id="cantidad" placeholder="Ej: 10">
+
+            <div class="botones">
+                <button onclick="guardarProducto()">Guardar</button>
+                <button onclick="limpiarFormulario()">Limpiar</button>
+                <button onclick="buscarProducto()">Buscar</button>
+            </div>
+
+        </section>
+
+        <section class="tabla-contenedor">
+
+            <h2>Productos Registrados</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaProductos">
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

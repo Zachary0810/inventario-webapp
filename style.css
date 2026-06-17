@@ -1,0 +1,300 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:30px;
+
+    background:linear-gradient(
+        135deg,
+        #6a11cb,
+        #8e44ad,
+        #2575fc
+    );
+
+    background-size:300% 300%;
+
+    animation:fondo 12s ease infinite;
+}
+
+@keyframes fondo{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+header{
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+
+    animation:entrada 1s ease;
+}
+
+.logo img{
+
+    width:400px;
+
+    height:300px;
+
+    object-fit:contain;
+
+    animation:flotar 3s ease-in-out infinite;
+
+    filter:drop-shadow(0 0 15px rgba(255,255,255,0.4));
+}
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+header h1{
+
+    font-size:2.2rem;
+}
+
+header p{
+
+    opacity:0.9;
+}
+
+main{
+
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:1fr 2fr;
+
+    gap:25px;
+}
+
+.formulario,
+.tabla-contenedor{
+
+    background:rgba(255,255,255,0.95);
+
+    border-radius:25px;
+
+    padding:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+
+    animation:entrada 1.2s ease;
+}
+
+h2{
+
+    color:#6a11cb;
+
+    margin-bottom:20px;
+}
+
+label{
+
+    display:block;
+
+    margin-top:12px;
+
+    margin-bottom:5px;
+
+    color:#444;
+
+    font-weight:600;
+}
+
+input{
+
+    width:100%;
+
+    padding:13px;
+
+    border-radius:12px;
+
+    border:2px solid #ddd;
+
+    transition:0.3s;
+}
+
+input:focus{
+
+    outline:none;
+
+    border-color:#6a11cb;
+
+    box-shadow:0 0 15px rgba(106,17,203,0.3);
+}
+
+.botones{
+
+    margin-top:20px;
+
+    display:flex;
+
+    gap:10px;
+}
+
+button{
+
+    flex:1;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #6a11cb,
+        #2575fc
+    );
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(106,17,203,0.4);
+}
+
+button:active{
+
+    transform:scale(0.97);
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    overflow:hidden;
+}
+
+th{
+
+    background:linear-gradient(
+        135deg,
+        #6a11cb,
+        #2575fc
+    );
+
+    color:white;
+
+    padding:15px;
+}
+
+td{
+
+    padding:13px;
+
+    border-bottom:1px solid #eee;
+}
+
+tbody tr{
+
+    transition:0.3s;
+}
+
+tbody tr:hover{
+
+    background:#f4eeff;
+
+    transform:scale(1.01);
+}
+
+@keyframes entrada{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:900px){
+
+    main{
+
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    body{
+
+        padding:15px;
+    }
+
+    header{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .botones{
+
+        flex-direction:column;
+    }
+
+    table{
+
+        font-size:0.85rem;
+    }
+}
